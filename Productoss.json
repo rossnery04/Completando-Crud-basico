@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Teclado inalámbrico",
+    "descripcion": "Teclado 101 teclas idioma inglés",
+    "precio": 1500.00
+  },
+  {
+    "id": 2,
+    "nombre": "Mouse inalámbrico",
+    "descripcion": "Mouse óptico inalámbrico",
+    "precio": 600.00
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor 23.5 pulgadas full hd",
+    "descripcion": "Monitor Full HD panel IPS",
+    "precio": 6500.00
+  }
+]
